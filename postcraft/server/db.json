@@ -1,0 +1,29 @@
+{
+  "scheduled": [
+    {
+      "id": "e4d3dcb6-eda4-493e-9716-871e057de072",
+      "runAt": 1772955240000,
+      "data": {
+        "platforms": [
+          "instagram"
+        ],
+        "mediaUrl": "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=1080&q=80",
+        "mediaType": "image",
+        "captions": {
+          "instagram": "Make the switch to eco-friendly living with our reusable bamboo straws 🌿💚! Ditch single-use plastics and join the movement towards a more sustainable future 🌎 #EcoFriendly #Sustainability #GoGreen",
+          "linkedin": "Make the switch to eco-friendly living with our reusable bamboo straws 🌿💚! Ditch single-use plastics and join the movement towards a more sustainable future 🌎 #EcoFriendly #Sustainability #GoGreen",
+          "twitter": "Make the switch to eco-friendly living with our reusable bamboo straws 🌿💚! Ditch single-use plastics and join the movement towards a more sustainable future 🌎 #EcoFriendly #Sustainability #GoGreen"
+        }
+      },
+      "status": "done",
+      "publishedAt": 1772955248088
+    }
+  ],
+  "instagram": {
+    "token": "EAAQ3RKpAMMIBTGgLsQmZA9K9Umy19Q25niz2zK6OMMYVpuBbepE4s5GAjYtz1Usz0AH1iklrMWhkOXFSFmoSsZAOq5yreRggZBVm8tR8AxWpTfK20a3vLQPAZA1nxpZAlyhu3TnOFYFUgguvJR7R5twPoqY9ADZBqkZCR8FkfYwAG7Y1jaMvFaREE9iyzHpdaeT",
+    "expiry": 1801758619651,
+    "accountId": "17841469970835125",
+    "metaAppId": "1186667960479938",
+    "metaAppSecret": "e9f1b5ecc78d2da0df57885dbd0bb44e"
+  }
+}
